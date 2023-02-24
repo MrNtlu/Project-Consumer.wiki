@@ -1,5 +1,3 @@
-# Project Consumer
-
 ## Table of Contents
 
 - [MVP](#MVP)
