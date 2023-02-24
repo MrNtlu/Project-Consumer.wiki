@@ -1,2 +1,3 @@
 - https://docs.api.jikan.moe/#tag/anime
-- https://api.jikan.moe/v4/genres/anime
+- GET Anime Genres https://api.jikan.moe/v4/genres/anime
+- GET Anime Reviews https://api.jikan.moe/v4/anime/{id}/reviews
