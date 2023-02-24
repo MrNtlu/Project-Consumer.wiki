@@ -1,0 +1,5 @@
+- https://www.igdb.com/api
+- https://github.com/consumet/api.consumet.org
+- https://api.thegamesdb.net / https://forums.thegamesdb.net/viewforum.php?f=10
+- https://myvideogamelist.com/
+- Extra Dataset's needed.
