@@ -11,6 +11,11 @@
   - [iOS/Flutter](https://github.com/MrNtlu/Project-Consumer/wiki/iOS-Flutter)
   - [Recommendation](https://github.com/MrNtlu/Project-Consumer/wiki/Recommendation-System)
 
+# Decide
+- Application Name
+- Domain Name
+- Logo
+
 # Ideas-Features
 
 - **User Interactions**
