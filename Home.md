@@ -1,7 +1,7 @@
 ## Table of Contents
 
 - [MVP](#MVP)
-- [Websites for Data](#Websites-for-Data)
+- [Data Docs](#Data-Docs)
 - [Ideas-Features](#Ideas-Features)
 - [Tech Stack](#Tech-Stack)
 - [Model Ideas](#Model-Ideas)
@@ -35,7 +35,7 @@
 - Share lists
 - Add reviews
 
-# Websites for Data
+# Data Docs
 
 Games (w/ Metacritic only)
 - https://rawg.io/
