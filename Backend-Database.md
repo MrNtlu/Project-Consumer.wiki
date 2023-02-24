@@ -1,6 +1,4 @@
-# Backend
-
-Django
+# Django
 
 ### Frameworks & Database
 - Django/Python & PostgreSQL
