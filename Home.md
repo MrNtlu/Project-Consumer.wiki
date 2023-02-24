@@ -1,8 +1,8 @@
 ## Table of Contents
 
+- [Ideas-Features](#Ideas-Features)
 - [MVP](#MVP)
 - [Data Docs](#Data-Docs)
-- [Ideas-Features](#Ideas-Features)
 - [Tech Stack](https://github.com/MrNtlu/Project-Consumer/wiki/Tech-Stack)
   - [Android](https://github.com/MrNtlu/Project-Consumer/wiki/Android)
   - [Backend](https://github.com/MrNtlu/Project-Consumer/wiki/Backend-Database)
