@@ -1,24 +1,28 @@
 # Backend
 
-### Frameworks and Language
-- 
+Django
+
+### Frameworks & Database
+- Django/Python & PostgreSQL
 
 ### Deployment Options
-- 
+#### Django & PostgreSQL
+- pythonanywhere.com
+- fly.io
+- render.com
+- https://appliku.com/
 
 ### Things to Search
-- Which stack to use
-- Deployment options
 - Elastic Search
+- Refresh Token-JWT Token
+- Security
 
+### Docs
+- https://medium.com/swlh/email-verified-user-registration-and-password-reset-in-django-ffb9b30939a8
 
-# Database
-
-PostgreSQL
-
-### Things to Search
-- Deployment options
-
+### Libraries
+- RestFramework
+- OpenAPI
 
 # Model Ideas
 
