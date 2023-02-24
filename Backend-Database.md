@@ -14,13 +14,16 @@
 - Elastic Search
 - Refresh Token-JWT Token
 - Security
+- Rate Limiting
 
 ### Docs
 - https://medium.com/swlh/email-verified-user-registration-and-password-reset-in-django-ffb9b30939a8
 
 ### Libraries
-- RestFramework
-- OpenAPI
+- djangorestframework
+- django-rest-swagger
+- django-filter
+- django-import-export
 
 # Model Ideas
 
