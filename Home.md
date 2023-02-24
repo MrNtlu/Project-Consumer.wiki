@@ -4,11 +4,11 @@
 - [Data Docs](#Data-Docs)
 - [Ideas-Features](#Ideas-Features)
 - [Tech Stack](https://github.com/MrNtlu/Project-Consumer/wiki/Tech-Stack)
-- [Backend/Database](https://github.com/MrNtlu/Project-Consumer/wiki/Backend-Database)
 - [Android](https://github.com/MrNtlu/Project-Consumer/wiki/Android)
-- [iOS/Flutter](https://github.com/MrNtlu/Project-Consumer/wiki/iOS-Flutter)
-- [Scraper](https://github.com/MrNtlu/Project-Consumer/wiki/Scraper)
+- [Backend](https://github.com/MrNtlu/Project-Consumer/wiki/Backend-Database)
 - [Frontend](https://github.com/MrNtlu/Project-Consumer/wiki/Frontend)
+- [Scraper](https://github.com/MrNtlu/Project-Consumer/wiki/Scraper)
+- [iOS/Flutter](https://github.com/MrNtlu/Project-Consumer/wiki/iOS-Flutter)
 - [Recommendation](https://github.com/MrNtlu/Project-Consumer/wiki/Recommendation-System)
 
 # Ideas-Features
