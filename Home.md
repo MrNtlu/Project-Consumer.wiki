@@ -1,2 +1,2 @@
-Welcome to the Project-Consumer wiki!
+How to retrieve data wiki!
 
