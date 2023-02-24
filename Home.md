@@ -37,9 +37,9 @@
 
 # Data Docs
 
-- [Anime](https://github.com/MrNtlu/Project-Consumer/wiki/Anime)
-- [Games](https://github.com/MrNtlu/Project-Consumer/wiki/Games)
-- [Movie/TvSeries](https://github.com/MrNtlu/Project-Consumer/wiki/Movie-TVSeries)
+- [Anime Docs](https://github.com/MrNtlu/Project-Consumer/wiki/Anime-API-Docs)
+- [Games Docs](https://github.com/MrNtlu/Project-Consumer/wiki/Games-API-Docs)
+- [Movie/TvSeries Docs](https://github.com/MrNtlu/Project-Consumer/wiki/Movie-TVSeries-API-Docs)
 - [Others](https://github.com/MrNtlu/Project-Consumer/wiki/Others)
 
 # Ideas-Features
