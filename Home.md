@@ -3,7 +3,7 @@
 - [MVP](#MVP)
 - [Data Docs](#Data-Docs)
 - [Ideas-Features](#Ideas-Features)
-- [Tech Stack](#Tech-Stack)
+- [Tech Stack](https://github.com/MrNtlu/Project-Consumer/wiki/Tech-Stack)
 - [Model Ideas](#Model-Ideas)
 - [Android](#Android)
 - [iOS](#iOS)
@@ -64,18 +64,6 @@
   * Upcoming series, reminder.
 - App that will help you save clip or page of book/anime/movie/series
   E.g. input book/movie name, add tag, add category, 
-
-
-# Tech Stack
-
-- Scraper [Reference](https://github.com/MrNtlu/Asset-Scraper)
-- Backend (Django or MERN)
-- Database PostgreSQL (Find Hosting)
-- Data/Data Analysis/AI for Recommendation [Not Decided]
-- Frontend Web [Not Decided]
-- Android Native - Flutter iOS
-
-<sub>Check dribble for designs.</sup>
 
 # Model Ideas
 
