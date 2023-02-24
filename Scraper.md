@@ -8,3 +8,5 @@ Both API and Scraper will be used.
 - Request-Promise
 - Puppeteer
 - Puppeteer-Extra 
+
+Reference: https://github.com/MrNtlu/Asset-Scraper
