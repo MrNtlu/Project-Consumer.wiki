@@ -1,0 +1,130 @@
+# Backend
+
+### Frameworks and Language
+- 
+
+### Deployment Options
+- 
+
+### Things to Search
+- Which stack to use
+- Deployment options
+- Elastic Search
+
+# Database
+
+PostgreSQL
+
+### Things to Search
+- Deployment options
+
+
+# Model Ideas
+
+User
+```
+id
+username
+password
+passwordResetToken
+userType (Premium etc.)
+createdAt
+updatedAt
+fcmToken
+refreshToken
+isMailNotificationAllowed
+isAppNotificationAllowed
+isOAuthUser
+OAuthType
+```
+
+Content (Anime - TVSeries/Movie - Games)
+```
+id
+title
+description
+releaseDate
+imagePath
+showcaseImages
+imdbID/malID
+language
+type (Movie, Game, TV Series, Anime(if needed), etc.)
+genreIds (list)
+tags (until decided how it should be handled automatically, should be internal use only.)
+externalScore 
+externalScoreType (Metacritics/Imdb etc.)
+seasons (Custom model releaseDate, episodes, seasonNum. If movie or game episode and seasonNum is 1)
+rate [CALCULATED]
+rateCount (How many voted) [CALCULATED]
+listCount (How many people listed) [CALCULATED]
+popularity (Should be calculated every week, score/scoreCount/listCount or aggregated) [CALCULATED]
+```
+
+Status Enum
+```
+Active 0 (Watching/Playing)
+Finished 1
+Dropped 2
+```
+
+GameList
+```
+id
+userID
+gameID
+rate
+timesFinished
+status (StatusEnum)
+achievementStatus (% of game finished nullable)
+createdAt
+updatedAt
+```
+
+MovieWatchList
+```
+id
+userID
+movieID
+rate
+timesFinished
+status (StatusEnum)
+createdAt
+updatedAt
+```
+
+TVSeriesWatchList
+```
+id
+userID
+tvID
+rate
+timesFinished
+status (StatusEnum)
+watchedEpisodes
+createdAt
+updatedAt
+```
+
+AnimeWatchList
+```
+id
+userID
+animeID
+rate
+timesFinished
+status (StatusEnum)
+watchedEpisodes
+createdAt
+updatedAt
+```
+
+ConsumeLater
+```
+id
+userID
+contentID
+order (Consume order)
+note (Nullable, note that user can leave for themselves.)
+```
+
+More...
