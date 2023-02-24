@@ -1,8 +1,8 @@
-- Scraper [Reference](https://github.com/MrNtlu/Asset-Scraper)
-- Backend (Django or MERN)
-- Database PostgreSQL (Find Hosting)
-- Data/Data Analysis/AI for Recommendation [Not Decided]
-- Frontend Web [Not Decided]
-- Android Native - Flutter iOS
+- [Android](https://github.com/MrNtlu/Project-Consumer/wiki/Android)
+- [Backend](https://github.com/MrNtlu/Project-Consumer/wiki/Backend-Database)
+- [Frontend](https://github.com/MrNtlu/Project-Consumer/wiki/Frontend)
+- [Scraper](https://github.com/MrNtlu/Project-Consumer/wiki/Scraper)
+- [iOS/Flutter](https://github.com/MrNtlu/Project-Consumer/wiki/iOS-Flutter)
+- [Recommendation](https://github.com/MrNtlu/Project-Consumer/wiki/Recommendation-System)
 
 <sub>Check dribble for designs.</sup>
