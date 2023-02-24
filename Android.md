@@ -1,5 +1,6 @@
-Design Architecture: MVVM
-Language: Kotlin
+**Design Architecture:** MVVM
+**Language:** Kotlin
+
 ### Package Structure
 ```
 ├── model
