@@ -1,3 +1,8 @@
-- https://docs.api.jikan.moe/#tag/anime
-- GET Anime Genres https://api.jikan.moe/v4/genres/anime
-- GET Anime Reviews https://api.jikan.moe/v4/anime/{id}/reviews
+### Get All Anime List
+`https://api.jikan.moe/v4/top/anime?page=PAGE_NUM`
+
+### Get Anime Genres
+`https://api.jikan.moe/v4/genres/anime`
+
+### Get Anime Reviews
+`https://api.jikan.moe/v4/anime/ANIME_ID/reviews`
