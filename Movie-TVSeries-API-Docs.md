@@ -13,12 +13,12 @@
 
 ### IMDB Score
 #### Get IMDB Score of the movie
-1- Get IMDB ID `https://api.themoviedb.org/3/movie/MOVIE_ID/external_ids?api_key=API_KEY`
-2- Get IMDB Score `https://imdb-api.com/en/API/Title/API_KEY/IMDB_ID/Ratings`
+1. Get IMDB ID `https://api.themoviedb.org/3/movie/MOVIE_ID/external_ids?api_key=API_KEY`
+2. Get IMDB Score `https://imdb-api.com/en/API/Title/API_KEY/IMDB_ID/Ratings`
 
 #### Get IMDB Score of the tv series
-1- Get IMDB ID `https://api.themoviedb.org/3/tv/TV_ID/external_ids?api_key=API_KEY`
-2- Get IMDB Score `https://imdb-api.com/en/API/Title/API_KEY/IMDB_ID/Ratings`
+1. Get IMDB ID `https://api.themoviedb.org/3/tv/TV_ID/external_ids?api_key=API_KEY`
+2. Get IMDB Score `https://imdb-api.com/en/API/Title/API_KEY/IMDB_ID/Ratings`
 
 ---
 
