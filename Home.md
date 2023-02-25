@@ -16,6 +16,11 @@
 - Domain Name
 - Logo
 
+# UI Notes
+- Watchlist and other buttons should be easily clickable without getting details.
+- Recommendation feedback buttons. Liked or disliked.
+- Login is not required and register should be very simple. 
+
 # Ideas-Features
 
 - **User Interactions**
@@ -26,7 +31,13 @@
   * Suggest content
   * Suggest genre/tag from default genre/tags for content.
   * Add Friends
-  * Show ratings and recommendations of friends
+  * Show ratings and recommendations of friends.
+- ** Level System ** (Optional)
+  * Users will level up depending on how much they've watched and rated.
+  * After some time, leaderboard can be added.
+  * User feedbacks will give points.
+  * Their contribution via feedback systems and recommendations will be rewarded.
+  * In the future, people who invite their friend will receive monthly premium if possible.
 - **What's Next**, recommendation based on user.
 - **Consume Later**, this feature will allow users to add content to consume next. Like listing movies to watch, games to play etc.
 - **Legend Content**, these are content that you play/watch multiple times. After x time of watch/play they'll be marked as legend for that user.
@@ -37,7 +48,7 @@
   * If currently airing, reminders.
   * Upcoming series, reminder.
 - App that will help you save clip or page of book/anime/movie/series
-  E.g. input book/movie name, add tag, add category.
+  E.g. input book/movie name, add tag, add category, 
 
 # MVP
 
@@ -67,4 +78,3 @@
 - [Games Docs](https://github.com/MrNtlu/Project-Consumer/wiki/Games-API-Docs)
 - [Movie/TvSeries Docs](https://github.com/MrNtlu/Project-Consumer/wiki/Movie-TVSeries-API-Docs)
 - [Others](https://github.com/MrNtlu/Project-Consumer/wiki/Others)
-
