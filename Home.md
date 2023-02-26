@@ -4,12 +4,12 @@
 - [MVP](#MVP)
 - [Data Docs](#Data-Docs)
 - [Tech Stack](https://github.com/MrNtlu/Project-Consumer/wiki/Tech-Stack)
-  - [Android](https://github.com/MrNtlu/Project-Consumer/wiki/Android)
-  - [Backend](https://github.com/MrNtlu/Project-Consumer/wiki/Backend-Database)
-  - [Frontend](https://github.com/MrNtlu/Project-Consumer/wiki/Frontend)
-  - [Scraper](https://github.com/MrNtlu/Project-Consumer/wiki/Scraper)
-  - [iOS/Flutter](https://github.com/MrNtlu/Project-Consumer/wiki/iOS-Flutter)
-  - [Recommendation](https://github.com/MrNtlu/Project-Consumer/wiki/Recommendation-System)
+  - [Android](https://github.com/MrNtlu/Project-Consumer/wiki/TS-Android)
+  - [Backend](https://github.com/MrNtlu/Project-Consumer/wiki/TS-Backend-Database)
+  - [Frontend](https://github.com/MrNtlu/Project-Consumer/wiki/TS-Frontend)
+  - [Scraper](https://github.com/MrNtlu/Project-Consumer/wiki/TS-Scraper)
+  - [iOS/Flutter](https://github.com/MrNtlu/Project-Consumer/wiki/TS-iOS-Flutter)
+  - [Recommendation](https://github.com/MrNtlu/Project-Consumer/wiki/TS-Recommendation-System)
 
 # Decide
 - Application Name
