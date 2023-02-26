@@ -58,7 +58,7 @@
   * Upcoming series, reminder.
 
 - App that will help you save clip or page of book/anime/movie/series
-  E.g. input book/movie name, add tag, add category, 
+  E.g. input book/movie name, add tag, add category.
 
 # MVP
 
