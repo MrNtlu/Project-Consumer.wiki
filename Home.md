@@ -10,6 +10,7 @@
   - [Scraper](https://github.com/MrNtlu/Project-Consumer/wiki/TS-Scraper)
   - [iOS/Flutter](https://github.com/MrNtlu/Project-Consumer/wiki/TS-iOS-Flutter)
   - [Recommendation](https://github.com/MrNtlu/Project-Consumer/wiki/TS-Recommendation-System)
+- [Mobile Design Ideas](https://github.com/MrNtlu/Project-Consumer/wiki/Design-Mobile)
 
 # Decide
 - Application Name
@@ -83,10 +84,10 @@
 
 # Data Docs
 
-- [Anime Docs](https://github.com/MrNtlu/Project-Consumer/wiki/Anime-API-Docs)
-- [Games Docs](https://github.com/MrNtlu/Project-Consumer/wiki/Games-API-Docs)
-- [Movie/TvSeries Docs](https://github.com/MrNtlu/Project-Consumer/wiki/Movie-TVSeries-API-Docs)
-- [Others](https://github.com/MrNtlu/Project-Consumer/wiki/Others)
+- [Anime Docs](https://github.com/MrNtlu/Project-Consumer/wiki/API-Docs-Anime)
+- [Games Docs](https://github.com/MrNtlu/Project-Consumer/wiki/API-Docs-Games)
+- [Movie/TvSeries Docs](https://github.com/MrNtlu/Project-Consumer/wiki/API-Docs-Movie-TVSeries)
+- [Others](https://github.com/MrNtlu/Project-Consumer/wiki/API-Docs-Others)
 
 
 
