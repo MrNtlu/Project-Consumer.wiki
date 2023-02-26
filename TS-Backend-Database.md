@@ -17,6 +17,8 @@
 - Rate Limiting
 - How to implement level system
   * Check triggers
+- Upcoming & currently airing games/tvseries-movies/anime
+  * Check them regularly and update them if there is a change.
 
 
 ### Docs
