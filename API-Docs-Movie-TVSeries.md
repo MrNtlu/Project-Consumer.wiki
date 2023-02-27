@@ -10,6 +10,17 @@
 ### Get list of all keyword ids
 * `http://files.tmdb.org/p/exports/keyword_ids_DAY_MONTH_2023.json.gz`
 
+---
+
+### Details
+#### Get details of the movie
+* `https://api.themoviedb.org/3/movie/MOVIE_ID?api_key=API_KEY&language=en-US`
+
+#### Get details of the tv series
+* `https://api.themoviedb.org/3/tv/TV_ID?api_key=API_KEY&language=en-US`
+
+---
+
 ### IMDB Score
 #### Get IMDB Score of the movie
 1. Get IMDB ID `https://api.themoviedb.org/3/movie/MOVIE_ID/external_ids?api_key=API_KEY`
