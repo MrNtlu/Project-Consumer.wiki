@@ -24,6 +24,11 @@
 ### Docs
 - https://medium.com/swlh/email-verified-user-registration-and-password-reset-in-django-ffb9b30939a8
 
+
+### References
+- https://github.com/MrNtlu/GraduationProject-Backend
+- https://github.com/MrNtlu/AnimeMangaHub-Backend
+
 ### Libraries
 - djangorestframework
 - django-rest-swagger
