@@ -22,6 +22,8 @@
 
 
 ### Docs
+- Caching https://docs.djangoproject.com/en/4.1/topics/cache/#redis
+- Password Hasher https://docs.djangoproject.com/en/4.1/topics/auth/passwords/#scrypt-usage
 - https://medium.com/swlh/email-verified-user-registration-and-password-reset-in-django-ffb9b30939a8
 
 
