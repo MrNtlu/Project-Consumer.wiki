@@ -3,6 +3,11 @@
 ### Frameworks & Database
 - Django/Python & PostgreSQL
 
+### Todo
+- [ ] Implement JWT Token with Refresh token
+- [ ] Search for security
+- [ ] Rate limiting
+
 ### Deployment Options
 #### Django & PostgreSQL
 - pythonanywhere.com
@@ -12,9 +17,6 @@
 
 ### Things to Search
 - Elastic Search
-- Refresh Token-JWT Token
-- Security
-- Rate Limiting
 - How to implement level system
   * Check triggers
 - Upcoming & currently airing games/tvseries-movies/anime
