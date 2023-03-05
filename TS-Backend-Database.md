@@ -21,13 +21,6 @@
 - Upcoming & currently airing games/tvseries-movies/anime
   * Check them regularly and update them if there is a change.
 
-
-### Docs
-- Caching https://docs.djangoproject.com/en/4.1/topics/cache/#redis
-- Password Hasher https://docs.djangoproject.com/en/4.1/topics/auth/passwords/#scrypt-usage
-- https://medium.com/swlh/email-verified-user-registration-and-password-reset-in-django-ffb9b30939a8
-
-
 ### References
 - https://github.com/MrNtlu/Asset-Manager
 - https://github.com/MrNtlu/JWT-Test-API
