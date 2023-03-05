@@ -6,10 +6,9 @@
 ### Todo
 - [ ] Implement JWT Token with Refresh token
 - [ ] Search for security
-- [ ] Rate limiting
 
 ### Deployment Options
-#### Django & PostgreSQL
+#### Golang & MongoDB
 - pythonanywhere.com
 - fly.io
 - render.com
