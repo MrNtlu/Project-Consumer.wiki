@@ -1,7 +1,7 @@
 # [Project-Consumer-Backend](https://github.com/MrNtlu/Project-Consumer-Backend)
 
 ### Frameworks & Database
-- Django/Python & PostgreSQL
+- Golang & MongoDB
 
 ### Todo
 - [ ] Implement JWT Token with Refresh token
