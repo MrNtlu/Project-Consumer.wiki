@@ -29,15 +29,28 @@
 
 
 ### References
-- https://github.com/MrNtlu/GraduationProject-Backend
-- https://github.com/MrNtlu/AnimeMangaHub-Backend
-- https://github.com/MrNtlu/MySiteDjango
+- https://github.com/MrNtlu/Asset-Manager
+- https://github.com/MrNtlu/JWT-Test-API
 
 ### Libraries
-- djangorestframework
-- django-rest-swagger
-- django-filter
-- django-import-export
+<ul>
+    <li> Swaggo/Swag
+    <li> Swaggo/Gin-Swagger
+    <li> Gin-limit-by-key
+    <li> Gin-Gonic
+    <li> Gin-jwt/v2
+    <li> Godotenv
+    <li> Mongo-Go-Driver
+    <li> Mongo-Go-Pagination
+    <li> Go-Password
+    <li> google/UUID
+    <li> logrush
+    <li> OAuth2
+    <li> Validator
+    <li> Golangci-lint
+    <li> appleboy/Go-FCM
+    <li> golang-module/Dongle
+</ul>
 
 # Model Ideas
 
