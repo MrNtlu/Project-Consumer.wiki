@@ -32,6 +32,7 @@
 ### References
 - https://github.com/MrNtlu/GraduationProject-Backend
 - https://github.com/MrNtlu/AnimeMangaHub-Backend
+- https://github.com/MrNtlu/MySiteDjango
 
 ### Libraries
 - djangorestframework
