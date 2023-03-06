@@ -8,6 +8,7 @@
 * `https://api.rawg.io/api/games/GAME_ID?key=API_KEY`
 
 ### Get upcoming games separately
+* `https://api.rawg.io/api/games?page=PAGE_NUM&key=API_KEY&dates=2023-03-06,2024-03-06&parent_platforms=1,2,3,6,7`
 
 ### Game Model
 
