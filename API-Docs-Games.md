@@ -1,3 +1,5 @@
+* API Key https://rawg.io/@username/apikey
+
 ### Get all genres with 6 games.
 * `https://api.rawg.io/api/genres?key=API_KEY`
 
