@@ -2,13 +2,13 @@
 - Docs https://developers.themoviedb.org/3/getting-started/introduction
 
 ### Get list of all movie ids
-* `http://files.tmdb.org/p/exports/movie_ids_DAY_MONTH_2023.json.gz`
+* `http://files.tmdb.org/p/exports/movie_ids_MONTH_DAY_2023.json.gz`
 
 ### Get list of all TV ids
-* `http://files.tmdb.org/p/exports/tv_series_ids_DAY_MONTH_2023.json.gz`
+* `http://files.tmdb.org/p/exports/tv_series_ids_MONTH_DAY_2023.json.gz`
 
 ### Get list of all keyword ids
-* `http://files.tmdb.org/p/exports/keyword_ids_DAY_MONTH_2023.json.gz`
+* `http://files.tmdb.org/p/exports/keyword_ids_MONTH_DAY_2023.json.gz`
 
 ---
 
