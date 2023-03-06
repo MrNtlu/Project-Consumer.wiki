@@ -22,13 +22,10 @@
 ---
 
 ### IMDB Score
-#### Get IMDB Score of the movie
-1. Get IMDB ID `https://api.themoviedb.org/3/movie/MOVIE_ID/external_ids?api_key=API_KEY`
-2. Get IMDB Score `https://imdb-api.com/en/API/Title/API_KEY/IMDB_ID/Ratings`
+APIs have limitation, IMDB information should be scraped.
 
 #### Get IMDB Score of the tv series
-1. Get IMDB ID `https://api.themoviedb.org/3/tv/TV_ID/external_ids?api_key=API_KEY`
-2. Get IMDB Score `https://imdb-api.com/en/API/Title/API_KEY/IMDB_ID/Ratings`
+* Get IMDB ID `https://api.themoviedb.org/3/tv/TV_ID/external_ids?api_key=API_KEY`
 
 ---
 
@@ -52,8 +49,11 @@
 ---
 
 ### Streaming
-#### Get platforms of the movie
+#### Get platforms for the movie
 * `https://api.themoviedb.org/3/movie/MOVIE_ID/watch/providers?api_key=API_KEY&language=en-US`
+
+#### Get platforms for the tv series
+* `https://api.themoviedb.org/3/tv/TV_ID/watch/providers?api_key=API_KEY&language=en-US`
 
 ---
 
@@ -64,7 +64,7 @@
 #### Get recommendation of the tv series
 * `https://api.themoviedb.org/3/tv/TV_ID/recommendations?api_key=API_KEY&language=en-US&page=PAGE_NUM`
 
-### Model
+### Movie Model
 
 ```
 id
@@ -75,8 +75,31 @@ imageURL
 smallImageURL
 status
 imdbID
+tmdbPopularity
 productionCompanies (List of (logo, name, originCountry))
 releaseDate
+genres (List of genre(id, name))
+streaming { countryCode, List of streaming (logo, name), List of buy (logo, name), List of rent (logo, name)}
+```
+
+### TVSeries Model
+
+```
+id
+titleOriginal
+titleEn
+description
+imageURL
+smallImageURL
+status
+imdbID
+tmdbPopularity
+totalSeasons
+totalEpisodes
+productionCompanies (List of (logo, name, originCountry))
+firstAirDate
+*networks (List of (logo, name, country))
+seasons (List of (airDate, episodeCount, name, description, seasonNum, imageURL))
 genres (List of genre(id, name))
 streaming { countryCode, List of streaming (logo, name), List of buy (logo, name), List of rent (logo, name)}
 ```
