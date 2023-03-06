@@ -79,6 +79,7 @@ tmdbPopularity
 productionCompanies (List of (logo, name, originCountry))
 releaseDate
 genres (List of genre(id, name))
+tags
 streaming { countryCode, List of streaming (logo, name), List of buy (logo, name), List of rent (logo, name)}
 rate [CALCULATED]
 rateCount (How many voted) [CALCULATED]
@@ -105,6 +106,7 @@ firstAirDate
 *networks (List of (logo, name, country))
 seasons (List of (airDate, episodeCount, name, description, seasonNum, imageURL))
 genres (List of genre(id, name))
+tags
 streaming { countryCode, List of streaming (logo, name), List of buy (logo, name), List of rent (logo, name)}
 rate [CALCULATED]
 rateCount (How many voted) [CALCULATED]
