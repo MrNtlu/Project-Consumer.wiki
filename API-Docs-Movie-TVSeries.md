@@ -80,6 +80,10 @@ productionCompanies (List of (logo, name, originCountry))
 releaseDate
 genres (List of genre(id, name))
 streaming { countryCode, List of streaming (logo, name), List of buy (logo, name), List of rent (logo, name)}
+rate [CALCULATED]
+rateCount (How many voted) [CALCULATED]
+listCount (How many people listed) [CALCULATED]
+popularity (Should be calculated every week, score/scoreCount/listCount or aggregated) [CALCULATED]
 ```
 
 ### TVSeries Model
@@ -102,4 +106,8 @@ firstAirDate
 seasons (List of (airDate, episodeCount, name, description, seasonNum, imageURL))
 genres (List of genre(id, name))
 streaming { countryCode, List of streaming (logo, name), List of buy (logo, name), List of rent (logo, name)}
+rate [CALCULATED]
+rateCount (How many voted) [CALCULATED]
+listCount (How many people listed) [CALCULATED]
+popularity (Should be calculated every week, score/scoreCount/listCount or aggregated) [CALCULATED]
 ```
