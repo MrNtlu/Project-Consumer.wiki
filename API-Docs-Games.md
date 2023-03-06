@@ -7,6 +7,8 @@
 ### Get game details
 * `https://api.rawg.io/api/games/GAME_ID?key=API_KEY`
 
+### Get upcoming games separately
+
 ### Game Model
 
 ```
