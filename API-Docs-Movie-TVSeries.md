@@ -48,6 +48,10 @@
 #### Get reviews of the tv series
 * `https://api.themoviedb.org/3/tv/TV_ID/reviews?api_key=API_KEY&language=en-US&page=PAGE_NUM`
 
+### Streaming Platforms
+#### Get platforms of the movie
+* `https://api.themoviedb.org/3/movie/MOVIE_ID/watch/providers?api_key=API_KEY&language=en-US`
+
 ---
 
 ### Recommendation
@@ -60,5 +64,16 @@
 ### Model
 
 ```
-
+id
+titleOriginal
+titleEn
+description
+imageURL
+smallImageURL
+status
+imdbID
+productionCompanies (List of (logo, name, originCountry))
+releaseDate
+genres (List of genre(id, name))
+streaming { countryCode, List of streaming (logo, name), List of buy (logo, name), List of rent (logo, name)}
 ```
