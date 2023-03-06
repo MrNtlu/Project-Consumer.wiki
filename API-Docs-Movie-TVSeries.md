@@ -79,7 +79,7 @@ tmdbPopularity
 productionCompanies (List of (logo, name, originCountry))
 releaseDate
 genres (List of genre(id, name))
-tags
+tags (until decided how it should be handled automatically, should be internal use only.)
 streaming { countryCode, List of streaming (logo, name), List of buy (logo, name), List of rent (logo, name)}
 rate [CALCULATED]
 rateCount (How many voted) [CALCULATED]
