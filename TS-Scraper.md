@@ -2,6 +2,7 @@ Both API and Scraper will be used.
 
 ### Deployment
 - Github Actions (?)
+- [Worker](https://workers.cloudflare.com/)
 
 ### Libraries
 - Cheerio
