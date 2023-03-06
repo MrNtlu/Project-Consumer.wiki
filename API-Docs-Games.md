@@ -28,6 +28,7 @@ rawgID
 rawgRating
 *subReddit
 ageRating
+relatedGames (List of rawgID)
 genres (list of (id, name))
 tags (until decided how it should be handled automatically, should be internal use only.)
 rate [CALCULATED]
