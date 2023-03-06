@@ -1,41 +1,6 @@
 ### Get all genres with 6 games.
 * `https://api.rawg.io/api/genres?key=API_KEY`
 
-### Get all tags with 6 games 
-* `https://api.rawg.io/api/tags?key=API_KEY&page=PAGE_NUM`
-Example Response
-```JSON
-{
-   "id":131,
-   "name":"Fast-Paced",
-   "slug":"fast-paced",
-   "games_count":10630,
-   "image_background":"https://media.rawg.io/media/games/eb2/eb24800b4491701eca481e7c990bce4a.jpg",
-   "language":"eng",
-   "games":[
-      {
-         "id":4291,
-         "slug":"counter-strike-global-offensive",
-         "name":"Counter-Strike: Global Offensive",
-         "added":14727
-      },
-      {
-         "id":2454,
-         "slug":"doom",
-         "name":"DOOM (2016)",
-         "added":12049
-      },
-      {
-         "id":3272,
-         "slug":"rocket-league",
-         "name":"Rocket League",
-         "added":11126
-      },
-      ...
-   ]
-}
-```
-
 ### Get all games
 * `https://api.rawg.io/api/games?page=PAGE_NUM&key=API_KEY&metacritic=1,100`
 
