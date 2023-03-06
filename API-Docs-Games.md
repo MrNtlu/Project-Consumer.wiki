@@ -41,3 +41,23 @@ Example Response
 
 ### Get game details
 * `https://api.rawg.io/api/games/GAME_ID?key=API_KEY`
+
+### Game Model
+
+```
+id
+title
+platforms (list of string)
+stores (list of string)
+releaseDate
+imageURL
+smallImageURL
+metacritic
+ageRating
+genres (list of (id, name))
+tags (until decided how it should be handled automatically, should be internal use only.)
+rate [CALCULATED]
+rateCount (How many voted) [CALCULATED]
+listCount (How many people listed) [CALCULATED]
+popularity (Should be calculated every week, score/scoreCount/listCount or aggregated) [CALCULATED]
+```
