@@ -48,7 +48,10 @@
 #### Get reviews of the tv series
 * `https://api.themoviedb.org/3/tv/TV_ID/reviews?api_key=API_KEY&language=en-US&page=PAGE_NUM`
 
-### Streaming Platforms
+
+---
+
+### Streaming
 #### Get platforms of the movie
 * `https://api.themoviedb.org/3/movie/MOVIE_ID/watch/providers?api_key=API_KEY&language=en-US`
 
