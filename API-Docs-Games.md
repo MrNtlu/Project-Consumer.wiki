@@ -49,10 +49,16 @@ id
 title
 platforms (list of string)
 stores (list of string)
+developers (list of (name, image))
+publishers (list of (name, image))
 releaseDate
 imageURL
 smallImageURL
 metacritic
+metacriticByPlatform (List of (metascore, platform))
+rawgID
+rawgRating
+*subReddit
 ageRating
 genres (list of (id, name))
 tags (until decided how it should be handled automatically, should be internal use only.)
