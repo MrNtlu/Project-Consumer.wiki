@@ -47,45 +47,6 @@
 
 # Model Ideas
 
-User
-```
-id
-username
-password
-passwordResetToken
-userType (Premium etc.)
-createdAt
-updatedAt
-fcmToken
-refreshToken
-isMailNotificationAllowed
-isAppNotificationAllowed
-isOAuthUser
-OAuthType
-```
-
-Content (Anime - TVSeries/Movie - Games)
-```
-id
-title
-description
-releaseDate
-imagePath
-showcaseImages
-imdbID/malID
-language
-type (Movie, Game, TV Series, Anime(if needed), etc.)
-genreIds (list)
-tags (until decided how it should be handled automatically, should be internal use only.)
-externalScore 
-externalScoreType (Metacritics/Imdb etc.)
-seasons (Custom model releaseDate, episodes, seasonNum. If movie or game episode and seasonNum is 1)
-rate [CALCULATED]
-rateCount (How many voted) [CALCULATED]
-listCount (How many people listed) [CALCULATED]
-popularity (Should be calculated every week, score/scoreCount/listCount or aggregated) [CALCULATED]
-```
-
 Status Enum
 ```
 Active 0 (Watching/Playing)
