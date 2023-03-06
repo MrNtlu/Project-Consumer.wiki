@@ -56,3 +56,9 @@
 
 #### Get recommendation of the tv series
 * `https://api.themoviedb.org/3/tv/TV_ID/recommendations?api_key=API_KEY&language=en-US&page=PAGE_NUM`
+
+### Model
+
+```
+
+```
