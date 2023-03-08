@@ -5,9 +5,15 @@ Both API and Scraper will be used.
 - [Worker](https://workers.cloudflare.com/)
 
 ### Libraries
-- Cheerio
-- Request-Promise
-- Puppeteer
-- Puppeteer-Extra 
+<ul>
+    <li> Mongoose
+    <li> Cheerio
+    <li> dotenv
+    <li> Puppeteer
+    <li> Puppeteer-Extra
+    <li> Gunzip-file
+    <li> ndjson
+    <li> nodejs-file-downloader
+</ul>
 
 Reference: https://github.com/MrNtlu/Asset-Scraper
