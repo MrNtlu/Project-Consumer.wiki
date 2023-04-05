@@ -12,6 +12,8 @@
 - Documentation in code.
 - Naming rule for String, layout, file, function etc.
 
+---
+
 **Design Architecture:** MVVM
 
 **Language:** Kotlin
