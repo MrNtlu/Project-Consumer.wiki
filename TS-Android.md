@@ -1,8 +1,8 @@
 ### Things to Search
 - Multi Module
- * https://github.com/sahinkaradeniz/AnimeApp
- * https://github.com/skydoves/Pokedex
- * https://developer.android.com/topic/modularization
+  * https://github.com/sahinkaradeniz/AnimeApp
+  * https://github.com/skydoves/Pokedex
+  * https://developer.android.com/topic/modularization
 - CI/CD (Github Actions CI, Firebase CD)
 - Unit Test/Integration Test etc.
 - Foldable Screens and Tablet support
@@ -11,7 +11,6 @@
 ### Rules
 - Documentation in code.
 - Naming rule for String, layout, file, function etc.
-
 
 **Design Architecture:** MVVM
 
