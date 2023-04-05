@@ -1,3 +1,18 @@
+### Things to Search
+- Multi Module
+ * https://github.com/sahinkaradeniz/AnimeApp
+ * https://github.com/skydoves/Pokedex
+ * https://developer.android.com/topic/modularization
+- CI/CD (Github Actions CI, Firebase CD)
+- Unit Test/Integration Test etc.
+- Foldable Screens and Tablet support
+- Deeplinking and Notification Redirection
+
+### Rules
+- Documentation in code.
+- Naming rule for String, layout, file, function etc.
+
+
 **Design Architecture:** MVVM
 
 **Language:** Kotlin
@@ -24,16 +39,6 @@
     ├── auth
     └── main
 ```
-
-### Things to Search
-- CI/CD (Github Actions CI, Firebase CD)
-- Unit Test/Integration Test etc.
-- Foldable Screens and Tablet support
-- Deeplinking and Notification Redirection
-
-### Rules
-- Documentation in code.
-- Naming rule for String, layout, file, function etc.
 
 ### Libraries
 - savedStateHandle - Process Death Handling
