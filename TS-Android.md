@@ -9,14 +9,13 @@
 - Deeplinking and Notification Redirection
 
 ### Things to read/watch
-- https://youtu.be/tOejplwuw3M
-- https://www.youtube.com/shorts/ZL8QZdo4bPY
-- https://www.youtube.com/shorts/ZL8QZdo4bPY
-- https://www.youtube.com/watch?v=ufq3LJ-5P6s&ab_channel=PhilippLackner
-- https://www.youtube.com/watch?v=t8VTLxMsufU&t=196s&ab_channel=PhilippLackner
-- https://www.youtube.com/watch?v=O7rPeWnCvhc&ab_channel=PhilippLackner
-- https://www.youtube.com/watch?v=d3YfoIDS46E&ab_channel=PhilippLackner
-- https://www.youtube.com/watch?v=4L3-DW-z7iI&ab_channel=CodinginFlow
+- [x] https://youtu.be/tOejplwuw3M
+- [x] https://www.youtube.com/shorts/ZL8QZdo4bPY
+- [x] https://www.youtube.com/watch?v=ufq3LJ-5P6s&ab_channel=PhilippLackner
+- [x] https://www.youtube.com/watch?v=t8VTLxMsufU&t=196s&ab_channel=PhilippLackner
+- [x] https://www.youtube.com/watch?v=O7rPeWnCvhc&ab_channel=PhilippLackner
+- [x] https://www.youtube.com/watch?v=d3YfoIDS46E&ab_channel=PhilippLackner
+- [x] https://www.youtube.com/watch?v=4L3-DW-z7iI&ab_channel=CodinginFlow
 - https://www.youtube.com/watch?v=OM4nA9Zykwk&ab_channel=CodingWithMitch
 - https://www.youtube.com/watch?v=p7-AffMucBw&ab_channel=PhilippLackner
 - https://www.youtube.com/watch?v=16SwTvzDO0A&ab_channel=AndroidDevelopers
