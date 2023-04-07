@@ -11,6 +11,8 @@
 - Caching https://www.youtube.com/watch?v=h9XKb4iGM-4&ab_channel=CodinginFlow
 - Implement https://github.com/MrNtlu/Mobillium-Case/tree/master/app/src/main/java/com/example/mobilliumcase
 - Dark Theme https://www.youtube.com/watch?v=94gvVpGsap8&ab_channel=AndroidKnowledge
+  * https://github.com/MrNtlu/BiSU-Task/blob/main/app/src/main/java/com/mrntlu/bisu/MainActivityViewModel.kt
+  * https://github.com/MrNtlu/BiSU-Task/tree/main/app/src/main/java/com/mrntlu/bisu
 
 ### Rules
 - Documentation in code.
