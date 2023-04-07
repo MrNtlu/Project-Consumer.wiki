@@ -7,9 +7,10 @@
 - Foldable Screens and Tablet support
 - Deeplinking and Notification Redirection
 
-### Things to read/watch
+### TODO
 - Caching https://www.youtube.com/watch?v=h9XKb4iGM-4&ab_channel=CodinginFlow
 - Implement https://github.com/MrNtlu/Mobillium-Case/tree/master/app/src/main/java/com/example/mobilliumcase
+- Dark Theme https://www.youtube.com/watch?v=94gvVpGsap8&ab_channel=AndroidKnowledge
 
 ### Rules
 - Documentation in code.
