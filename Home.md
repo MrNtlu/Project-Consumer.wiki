@@ -23,6 +23,12 @@
 - Recommendation feedback buttons. Liked or disliked.
 - Login is not required and register should be very simple. 
 
+# TODO
+- **Extra Information**
+  * Casting Members, Characters etc.
+  * If possible get number of ratings e.g. 1 Star 100, 2 Star 2340 etc.
+  * Get Trailer links
+
 # Ideas-Features
 
 - **User Interactions**
@@ -35,7 +41,7 @@
   * Add Friends
   * Show ratings and recommendations of friends.
 
-- ** Logs/History **
+- **Logs/History**
   * Keep logs by date
 
 - **Level System** (Optional)
