@@ -18,11 +18,6 @@
 - Logo
 - Color Palette
 
-# UI Notes
-- Watchlist and other buttons should be easily clickable without getting details.
-- Recommendation feedback buttons. Liked or disliked.
-- Login is not required and register should be very simple. 
-
 # TODO
 - **Extra Information**
   * Casting Members, Characters etc.
