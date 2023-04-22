@@ -19,10 +19,16 @@
 - Color Palette
 
 # TODO
-- **Extra Information**
-  * Casting Members, Characters etc.
-  * If possible get number of ratings e.g. 1 Star 100, 2 Star 2340 etc.
-  * Get Trailer links
+- Get genres for Mobile
+  * Anime
+    * https://myanimelist.net/anime/genre/1/Action
+    * https://api.jikan.moe/v4/genres/anime
+  * Movie/TVSeries
+    * Get image links with matching genres.
+    * https://api.themoviedb.org/3/genre/movie/list?api_key=e3da88a1a7e7b8afd3a7d07638970529&language=en-US
+    * https://api.themoviedb.org/3/genre/tv/list?api_key=e3da88a1a7e7b8afd3a7d07638970529&language=en-US
+  * Game
+    * https://api.rawg.io/api/genres?key=ca436d9694794822b768ab4f1490ebd5
 
 # Ideas-Features
 
