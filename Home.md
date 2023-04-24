@@ -13,7 +13,13 @@
 - [Mobile Design Ideas](https://github.com/MrNtlu/Project-Consumer/wiki/Design-Mobile)
 
 # Decide
-- Application Name
+- Application Name (Pixel, Entertainment, Consume)
+  * Consumeplay
+  * EntertaiNation
+  * Entertainz
+  * Consumaplex
+  * Enterticio
+  * 
 - Domain Name
 - Logo
 - Color Palette
