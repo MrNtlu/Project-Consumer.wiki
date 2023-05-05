@@ -38,6 +38,9 @@
 
 # Ideas-Features
 
+- **Email Suggestion System**
+  * Send emails to users and let them opt-in out.
+
 - **User Interactions**
   * Rate content.
   * Add content as watching/watched/plan to/dropped.
