@@ -19,9 +19,21 @@
   * Entertainz
   * Consumaplex
   * Enterticio
-  * 
+  * WatchPlayRate: This name highlights the core features of your app - users can watch or play content, and rate it.
+  * MyScreenList: This name combines the idea of a personalized list with the screen-based entertainment your app provides.
+  * FlickGameShow: This name plays on the idea of "flicking" through content, while also incorporating the different types of media your app covers.
+  * EntertainMe: This name is simple and catchy, and suggests that the app is a one-stop-shop for all things entertainment.
+BingeBox: This name conveys the idea of a container or repository for watching multiple episodes or seasons of a show in one sitting.
+  * Watchlistify: This name combines "watchlist" (the feature in your app that allows users to add content they want to watch) with "ify" (a popular suffix used in tech company names).
+  * ScreenVault: This name plays on the idea of a secure place to store all your favorite movies, TV shows, and games.
+
 - Domain Name
 - Logo
+  * Canva
+  * LogoMakr
+  * Logojoy
+  * Ucraft
+  * Hatchful
 - Color Palette
 
 # TODO
