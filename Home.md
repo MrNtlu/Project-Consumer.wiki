@@ -13,6 +13,8 @@
 - [Mobile Design Ideas](https://github.com/MrNtlu/Project-Consumer/wiki/Design-Mobile)
 
 # Decide
+- Description
+  * Users can track the content that they watch or play. Users can discover and add Anime, Movies, TV Shows and Games to their list and give scores. 
 - Application Name (Pixel, Entertainment, Consume)
   * Consumeplay
   * EntertaiNation
