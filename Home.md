@@ -13,8 +13,16 @@
 - [Mobile Design Ideas](https://github.com/MrNtlu/Project-Consumer/wiki/Design-Mobile)
 
 # Decide
-- Description
-  * Users can track the content that they watch or play. Users can discover and add Anime, Movies, TV Shows and Games to their list and give scores. 
+- Store Description
+```
+Introducing our fantastic new mobile application that's perfect for anyone who loves to keep track of the media they watch or play! With our app, you'll have access to an incredible array of Anime, Movies, TV Shows, and Games, all at your fingertips.
+
+Our app makes it easy to discover new content that you're sure to love. With powerful search features, you can quickly find exactly what you're looking for. Once you've found your favorite content, you can add it to your list and give it a score, so you never forget which ones you enjoyed the most.
+
+One of the best features of our app is the ability to create custom watch and play lists. Whether you're saving content to enjoy later or creating a playlist for a binge-watching session, our app makes it simple and convenient.
+
+So what are you waiting for? Download our app today and start tracking, discovering, and enjoying all your favorite content like never before!
+```
 - Application Name (Pixel, Entertainment, Consume)
   * Consumeplay
   * EntertaiNation
