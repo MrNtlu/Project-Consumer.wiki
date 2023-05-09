@@ -40,6 +40,8 @@ So what are you waiting for? Download our app today and start tracking, discover
 - Color Palette
 
 # TODO
+- Add logs to backend for future leveling system
+- TV Series rate each season not full tv series
 - Get genres for Mobile
   * Anime
     * https://myanimelist.net/anime/genre/1/Action
@@ -56,6 +58,9 @@ So what are you waiting for? Download our app today and start tracking, discover
 - **Email Suggestion System**
   * Send emails to users and let them opt-in out.
 
+- **Logs/History**
+  * Keep logs by date
+
 - **User Interactions**
   * Rate content.
   * Add content as watching/watched/plan to/dropped.
@@ -66,15 +71,13 @@ So what are you waiting for? Download our app today and start tracking, discover
   * Add Friends
   * Show ratings and recommendations of friends.
 
-- **Logs/History**
-  * Keep logs by date
-
-- **Level System** (Optional)
+- **Level System**
   * Users will level up depending on how much they've watched and rated.
   * After some time, leaderboard can be added.
   * User feedbacks will give points.
   * Their contribution via feedback systems and recommendations will be rewarded.
   * In the future, people who invite their friend will receive monthly premium if possible.
+  * Survey system, ask users for their opinions favourites etc. and reward them.
 
 - **What's Next**, recommendation based on user.
   * Allow users to give feedback, liked or remove.
@@ -92,30 +95,6 @@ So what are you waiting for? Download our app today and start tracking, discover
   * If currently airing, reminders.
   * Upcoming series, reminder.
 
-- App that will help you save clip or page of book/anime/movie/series
-  E.g. input book/movie name, add tag, add category.
-
-# MVP
-
-**Phase 1**
-- View/Search Movies etc.
-  - User login is not required but optional.
-
-**Phase 2**
-- Scoring/Voting
-- Mark as watched/planning/watching etc.
-
-**Phase 3**
-- Watch List (Watched/Plan to Watch/Dropped/Watching)
-
-**Phase 4**
-- Show recommendations
-- Genre/Tag suggestions
-
-**Phase 5**
-- Create custom lists
-- Share lists
-- Add reviews
 
 # Data Docs
 
