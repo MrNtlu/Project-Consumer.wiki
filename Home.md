@@ -54,6 +54,8 @@ So what are you waiting for? Download our app today and start tracking, discover
     * https://api.rawg.io/api/genres?key=ca436d9694794822b768ab4f1490ebd5
 
 # Ideas-Features
+- **Weekly Quiz**
+  * Leaderboard
 
 - **Email Suggestion System**
   * Send emails to users and let them opt-in out.
