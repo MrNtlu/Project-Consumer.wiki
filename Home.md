@@ -82,6 +82,7 @@ So what are you waiting for? Download our app today and start tracking, discover
   * Survey system, ask users for their opinions favourites etc. and reward them.
 
 - **What's Next**, recommendation based on user.
+  * Swipe Left and Right for recommendation
   * Allow users to give feedback, liked or remove.
   * Users should be able to opt-out or prefer genres.
 
