@@ -54,6 +54,9 @@ So what are you waiting for? Download our app today and start tracking, discover
     * https://api.rawg.io/api/genres?key=ca436d9694794822b768ab4f1490ebd5
 
 # Ideas-Features
+- **Import from MAL and other potential sites**
+  * Check their ways to export and json and see if possible to import data.
+
 - **Weekly Quiz**
   * Leaderboard
 
