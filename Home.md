@@ -40,6 +40,7 @@ So what are you waiting for? Download our app today and start tracking, discover
 - Color Palette
 
 # TODO
+- Backend watchlater mark as complete function and move to user list
 - Add logs to backend for future leveling system
 - TV Series rate each season not full tv series
 - Get genres for Mobile
